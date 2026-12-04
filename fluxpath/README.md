@@ -1,6 +1,6 @@
 # FluxPath
 
-AI harness with a judgment layer. Built by Eastsoft Inc. on Open WebUI; protocol iLang v5.0.
+AI harness with a judgment layer. Built by Eastsoft Inc. on Open WebUI; protocol iLang 5.1.3.
 
 This directory holds everything FluxPath adds. The rest of the repository is Open WebUI as
 published upstream, with its branding intact as the Open WebUI License requires; the instance
@@ -18,3 +18,5 @@ name is set through `WEBUI_NAME`, which upstream renders as "FluxPath (Open WebU
 
 Conversations are never stored on FluxPath servers: ordinary users get temporary chats only, and
 every user brings their own model key.
+
+Files under fluxpath/ are MIT licensed, Copyright (c) 2026 iLang Inc.; the rest of the repository keeps the upstream Open WebUI License.

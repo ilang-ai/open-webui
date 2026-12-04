@@ -2,7 +2,7 @@
 title: FluxPath Judgment Layer
 author: Eastsoft Inc.
 author_url: https://fluxpath.app
-description: Before every model request, asks an iLang v5.0 judgment endpoint (POST /v1/judge) how to proceed and acts on the returned mode, M1 to M8. Judgments are logged in the browser, not on the server.
+description: Before every model request, asks an iLang 5.1.3 judgment endpoint (POST /v1/judge) how to proceed and acts on the returned mode, M1 to M8. Judgments are logged in the browser, not on the server.
 version: 0.1.0
 license: MIT
 """

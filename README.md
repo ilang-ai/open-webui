@@ -1,3 +1,5 @@
+> **FluxPath fork.** This is [Open WebUI](https://github.com/open-webui/open-webui) with an iLang 5.1.3 judgment filter in front of every model request. Everything FluxPath adds lives under [fluxpath/](fluxpath/); the upstream README follows.
+
 # Open WebUI 👋
 
 ![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social)
